@@ -4,38 +4,39 @@
   <!-- EN: bionic damaged thrumbo -->
   <BionicDamagedThrumboPawn.label>thrumbo bionique endommagé</BionicDamagedThrumboPawn.label>
   <!-- EN: thrumbo assembly -->
-  <BionicDamagedThrumboPawn.lifeStages.thrumbo_assembly.label>assemblage de thrumbo</BionicDamagedThrumboPawn.lifeStages.thrumbo_assembly.label>
-  <BionicDamagedThrumboPawn.lifeStages.thrumbo_assembly.labelPlural>assemblage de thrumbo</BionicDamagedThrumboPawn.lifeStages.thrumbo_assembly.labelPlural>
+  <BionicDamagedThrumboPawn.lifeStages.thrumbo_assembly.label>thrumbo en assemblage</BionicDamagedThrumboPawn.lifeStages.thrumbo_assembly.label>
+  <BionicDamagedThrumboPawn.lifeStages.thrumbo_assembly.labelPlural>thrumbos en assemblage</BionicDamagedThrumboPawn.lifeStages.thrumbo_assembly.labelPlural>
   <!-- EN: bionic thrumbo -->
   <BionicThrumboPawn.label>thrumbo bionique</BionicThrumboPawn.label>
   <!-- EN: bionic thrumbo calf -->
-  <BionicThrumboPawn.lifeStages.bionic_thrumbo_calf.label>veau thrumbo bionique</BionicThrumboPawn.lifeStages.bionic_thrumbo_calf.label>
+  <BionicThrumboPawn.lifeStages.bionic_thrumbo_calf.label>bébé thrumbo bionique</BionicThrumboPawn.lifeStages.bionic_thrumbo_calf.label>
   <!-- EN: bionic thrumbo calves -->
-  <BionicThrumboPawn.lifeStages.bionic_thrumbo_calf.labelPlural>veaux thrumbo bioniques</BionicThrumboPawn.lifeStages.bionic_thrumbo_calf.labelPlural>
+  <BionicThrumboPawn.lifeStages.bionic_thrumbo_calf.labelPlural>bébés thrumbos bioniques</BionicThrumboPawn.lifeStages.bionic_thrumbo_calf.labelPlural>
   <!-- EN: black thrumbo -->
   <BlackThrumboPawn.label>thrumbo noir</BlackThrumboPawn.label>
   <!-- EN: black thrumbo calf -->
-  <BlackThrumboPawn.lifeStages.black_thrumbo_calf.label>veau thrumbo noir</BlackThrumboPawn.lifeStages.black_thrumbo_calf.label>
+  <BlackThrumboPawn.lifeStages.black_thrumbo_calf.label>bébé thrumbo noir</BlackThrumboPawn.lifeStages.black_thrumbo_calf.label>
   <!-- EN: black thrumbo calves -->
-  <BlackThrumboPawn.lifeStages.black_thrumbo_calf.labelPlural>veaux thrumbo noirs</BlackThrumboPawn.lifeStages.black_thrumbo_calf.labelPlural>
+  <BlackThrumboPawn.lifeStages.black_thrumbo_calf.labelPlural>bébés thrumbos noirs</BlackThrumboPawn.lifeStages.black_thrumbo_calf.labelPlural>
   <!-- EN: Blond thrumbo -->
-  <BlondThrumboPawn.label>Thrumbo blond</BlondThrumboPawn.label>
+  <BlondThrumboPawn.label>thrumbo blond</BlondThrumboPawn.label>
   <!-- EN: Blonde thrumbo -->
-  <BlondThrumboPawn.labelFemale>Thrumbo blond</BlondThrumboPawn.labelFemale>
+  <BlondThrumboPawn.labelFemale>thrumbo blond</BlondThrumboPawn.labelFemale>
   <!-- EN: Blond thrumbo calf -->
-  <BlondThrumboPawn.lifeStages.Blond_thrumbo_calf.label>Veau thrumbo blond</BlondThrumboPawn.lifeStages.Blond_thrumbo_calf.label>
+  <BlondThrumboPawn.lifeStages.Blond_thrumbo_calf.label>bébé thrumbo blond</BlondThrumboPawn.lifeStages.Blond_thrumbo_calf.label>
   <!-- EN: blond thrumbo calves -->
-  <BlondThrumboPawn.lifeStages.Blond_thrumbo_calf.labelPlural>veaux thrumbo blonds</BlondThrumboPawn.lifeStages.Blond_thrumbo_calf.labelPlural>
+  <BlondThrumboPawn.lifeStages.Blond_thrumbo_calf.labelPlural>bébés thrumbos blonds</BlondThrumboPawn.lifeStages.Blond_thrumbo_calf.labelPlural>
   <!-- EN: ginger thrumbo -->
-  <GingerThrumboPawn.label>thrumbo gingembre</GingerThrumboPawn.label>
+  <GingerThrumboPawn.label>thrumbo roux</GingerThrumboPawn.label>
   <!-- EN: ginger thrumbo calf -->
-  <GingerThrumboPawn.lifeStages.ginger_thrumbo_calf.label>veau thrumbo roux</GingerThrumboPawn.lifeStages.ginger_thrumbo_calf.label>
+  <GingerThrumboPawn.lifeStages.ginger_thrumbo_calf.label>bébé thrumbo roux</GingerThrumboPawn.lifeStages.ginger_thrumbo_calf.label>
   <!-- EN: ginger thrumbo calves -->
-  <GingerThrumboPawn.lifeStages.ginger_thrumbo_calf.labelPlural>veaux thrumbo au gingembre</GingerThrumboPawn.lifeStages.ginger_thrumbo_calf.labelPlural>
+  <GingerThrumboPawn.lifeStages.ginger_thrumbo_calf.labelPlural>bébés thrumbos roux</GingerThrumboPawn.lifeStages.ginger_thrumbo_calf.labelPlural>
   <!-- EN: silver thrumbo -->
-  <SilverThrumboPawn.label>thrumbo d'argent</SilverThrumboPawn.label>
+  <SilverThrumboPawn.label>thrumbo argenté</SilverThrumboPawn.label>
   <!-- EN: Silver thrumbo calf -->
-  <SilverThrumboPawn.lifeStages.Silver_thrumbo_calf.label>Veau thrumbo argenté</SilverThrumboPawn.lifeStages.Silver_thrumbo_calf.label>
+  <SilverThrumboPawn.lifeStages.Silver_thrumbo_calf.label>bébé thrumbo argenté</SilverThrumboPawn.lifeStages.Silver_thrumbo_calf.label>
   <!-- EN: silver thrumbo calves -->
-  <SilverThrumboPawn.lifeStages.Silver_thrumbo_calf.labelPlural>veaux thrumbo argentés</SilverThrumboPawn.lifeStages.Silver_thrumbo_calf.labelPlural>
+  <SilverThrumboPawn.lifeStages.Silver_thrumbo_calf.labelPlural>bébés thrumbos argentés</SilverThrumboPawn.lifeStages.Silver_thrumbo_calf.labelPlural>
+  <Thrumbo.label>thrumbo blanc</Thrumbo.label>
 </LanguageData>
