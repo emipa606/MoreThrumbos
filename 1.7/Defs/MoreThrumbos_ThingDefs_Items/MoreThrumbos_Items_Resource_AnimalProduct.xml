@@ -27,6 +27,7 @@
     <ingestible>
       <preferability>MealLavish</preferability>
       <foodType>AnimalProduct, Fluid</foodType>
+      <babiesCanIngest>true</babiesCanIngest>
     </ingestible>
     <thingCategories>
       <li>AnimalProductRaw</li>

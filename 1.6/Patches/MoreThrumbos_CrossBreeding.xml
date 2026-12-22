@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- The game only reads the list of the male (mating) or of the attacked animal (aggro), so the vanilla thrumbos need the new races in their own lists. AlphaThrumbo only exists with Odyssey. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Thrumbo" or defName="AlphaThrumbo"]/race/canCrossBreedWith</xpath>
+    <value>
+      <li>GingerThrumbo</li>
+      <li>BlondThrumbo</li>
+      <li>BlackThrumbo</li>
+      <li>SilverThrumbo</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Thrumbo" or defName="AlphaThrumbo"]/race/crossAggroWith</xpath>
+    <value>
+      <li>GingerThrumbo</li>
+      <li>BlondThrumbo</li>
+      <li>BlackThrumbo</li>
+      <li>SilverThrumbo</li>
+    </value>
+  </Operation>
+</Patch>
