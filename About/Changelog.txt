@@ -1,5 +1,10 @@
 # Changelog for MoreThrumbos
 
+1.7.1 - Fix crossbreeding, baby feeding and odyssey ability.
+Updated french translation.
+Thanks to VincentRoth
+
+
 1.7.0 - Mod updated for 1.7 and passed autotests
 
 
