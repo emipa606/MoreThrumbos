@@ -95,6 +95,22 @@
       <gestationPeriodDays>40</gestationPeriodDays>
       <manhunterOnDamageChance>1.00</manhunterOnDamageChance>
       <lifeExpectancy>180</lifeExpectancy>
+      <canCrossBreedWith>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">AlphaThrumbo</li>
+        <li>Thrumbo</li>
+        <li>BlondThrumbo</li>
+        <li>BlackThrumbo</li>
+        <li>SilverThrumbo</li>
+        <li MayRequire="Mlie.RoyalThrumbos">RoyalThrumbo</li>
+      </canCrossBreedWith>
+      <crossAggroWith>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">AlphaThrumbo</li>
+        <li>Thrumbo</li>
+        <li>BlondThrumbo</li>
+        <li>BlackThrumbo</li>
+        <li>SilverThrumbo</li>
+        <li MayRequire="Mlie.RoyalThrumbos">RoyalThrumbo</li>
+      </crossAggroWith>
       <willNeverEat>
         <li MayRequire="Ludeon.RimWorld.Royalty">Plant_TreeAnima</li>
         <li MayRequire="Ludeon.RimWorld.Ideology">Plant_TreeGauranlen</li>
@@ -142,6 +158,9 @@
     <combatPower>600</combatPower>
     <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>1</ecoSystemWeight>
+    <abilities>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">ThrumboRoar</li>
+    </abilities>
     <lifeStages>
       <li>
         <label>ginger thrumbo calf</label>
@@ -288,6 +307,22 @@
       <gestationPeriodDays>30</gestationPeriodDays>
       <manhunterOnDamageChance>0.80</manhunterOnDamageChance>
       <lifeExpectancy>480</lifeExpectancy>
+      <canCrossBreedWith>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">AlphaThrumbo</li>
+        <li>Thrumbo</li>
+        <li>GingerThrumbo</li>
+        <li>BlackThrumbo</li>
+        <li>SilverThrumbo</li>
+        <li MayRequire="Mlie.RoyalThrumbos">RoyalThrumbo</li>
+      </canCrossBreedWith>
+      <crossAggroWith>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">AlphaThrumbo</li>
+        <li>Thrumbo</li>
+        <li>GingerThrumbo</li>
+        <li>BlackThrumbo</li>
+        <li>SilverThrumbo</li>
+        <li MayRequire="Mlie.RoyalThrumbos">RoyalThrumbo</li>
+      </crossAggroWith>
       <willNeverEat>
         <li MayRequire="Ludeon.RimWorld.Royalty">Plant_TreeAnima</li>
         <li MayRequire="Ludeon.RimWorld.Ideology">Plant_TreeGauranlen</li>
@@ -336,6 +371,9 @@
     <combatPower>500</combatPower>
     <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>1</ecoSystemWeight>
+    <abilities>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">ThrumboRoar</li>
+    </abilities>
     <lifeStages>
       <li>
         <label>Blond thrumbo calf</label>
@@ -520,6 +558,9 @@
     <combatPower>250</combatPower>
     <canArriveManhunter>true</canArriveManhunter>
     <ecoSystemWeight>1</ecoSystemWeight>
+    <abilities>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">ThrumboRoar</li>
+    </abilities>
     <lifeStages>
       <li>
         <label>thrumbo assembly</label>
@@ -713,6 +754,9 @@
     <combatPower>800</combatPower>
     <canArriveManhunter>true</canArriveManhunter>
     <ecoSystemWeight>1</ecoSystemWeight>
+    <abilities>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">ThrumboRoar</li>
+    </abilities>
     <lifeStages>
       <li>
         <label>bionic thrumbo calf</label>
@@ -859,6 +903,22 @@
       <gestationPeriodDays>30</gestationPeriodDays>
       <manhunterOnDamageChance>1.00</manhunterOnDamageChance>
       <lifeExpectancy>1850</lifeExpectancy>
+      <canCrossBreedWith>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">AlphaThrumbo</li>
+        <li>Thrumbo</li>
+        <li>GingerThrumbo</li>
+        <li>BlondThrumbo</li>
+        <li>SilverThrumbo</li>
+        <li MayRequire="Mlie.RoyalThrumbos">RoyalThrumbo</li>
+      </canCrossBreedWith>
+      <crossAggroWith>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">AlphaThrumbo</li>
+        <li>Thrumbo</li>
+        <li>GingerThrumbo</li>
+        <li>BlondThrumbo</li>
+        <li>SilverThrumbo</li>
+        <li MayRequire="Mlie.RoyalThrumbos">RoyalThrumbo</li>
+      </crossAggroWith>
       <willNeverEat>
         <li MayRequire="Ludeon.RimWorld.Royalty">Plant_TreeAnima</li>
         <li MayRequire="Ludeon.RimWorld.Ideology">Plant_TreeGauranlen</li>
@@ -906,6 +966,9 @@
     <combatPower>600</combatPower>
     <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>1</ecoSystemWeight>
+    <abilities>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">ThrumboRoar</li>
+    </abilities>
     <lifeStages>
       <li>
         <label>black thrumbo calf</label>
@@ -1052,6 +1115,22 @@
       <gestationPeriodDays>30</gestationPeriodDays>
       <manhunterOnDamageChance>0.80</manhunterOnDamageChance>
       <lifeExpectancy>480</lifeExpectancy>
+      <canCrossBreedWith>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">AlphaThrumbo</li>
+        <li>Thrumbo</li>
+        <li>GingerThrumbo</li>
+        <li>BlondThrumbo</li>
+        <li>BlackThrumbo</li>
+        <li MayRequire="Mlie.RoyalThrumbos">RoyalThrumbo</li>
+      </canCrossBreedWith>
+      <crossAggroWith>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">AlphaThrumbo</li>
+        <li>Thrumbo</li>
+        <li>GingerThrumbo</li>
+        <li>BlondThrumbo</li>
+        <li>BlackThrumbo</li>
+        <li MayRequire="Mlie.RoyalThrumbos">RoyalThrumbo</li>
+      </crossAggroWith>
       <willNeverEat>
         <li MayRequire="Ludeon.RimWorld.Royalty">Plant_TreeAnima</li>
         <li MayRequire="Ludeon.RimWorld.Ideology">Plant_TreeGauranlen</li>
@@ -1099,6 +1178,9 @@
     <combatPower>500</combatPower>
     <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>1</ecoSystemWeight>
+    <abilities>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">ThrumboRoar</li>
+    </abilities>
     <lifeStages>
       <li>
         <label>Silver thrumbo calf</label>
